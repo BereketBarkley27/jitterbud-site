@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; --back: #edefea; --card: #f8f9f6; --ink: #2c3531; --soft: #5d6963; }
+@media (prefers-color-scheme: dark) { :root { --back: #161a19; --card: #202625; --ink: #e3e7e2; --soft: #9ba7a1; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--ink); font: 400 16px/1.6 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+main { max-width: 620px; margin: 0 auto; padding: 48px 20px 72px; }
+img { display: block; width: 72px; height: 72px; border-radius: 16px; margin-bottom: 20px; }
+h1 { font-size: 26px; font-weight: 400; margin: 0 0 6px; }
+h2 { font-size: 17px; font-weight: 500; margin: 0 0 4px; }
+p { margin: 0; color: var(--soft); }
+section { background: var(--card); border-radius: 10px; padding: 16px; margin-top: 12px; }
+section p + p { margin-top: 10px; }
+.lead { margin-bottom: 28px; }
+a { color: var(--ink); text-underline-offset: 3px; }
+nav { margin-top: 28px; display: flex; gap: 20px; }
